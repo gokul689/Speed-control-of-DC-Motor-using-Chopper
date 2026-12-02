@@ -36,8 +36,8 @@ Another way is to open is through START icon of MATLAB Start ⇒ Simulink ⇒ Li
 ## Observation
 <img width="890" height="317" alt="image" src="https://github.com/user-attachments/assets/1623adf8-cf38-493b-bd30-a48afa6a80f1" />
 
-
-
+## GRAPH
+<img width="1051" height="402" alt="image" src="https://github.com/user-attachments/assets/ed25604b-20b2-487d-b506-28a44998bebf" />
 
 ## Result
   The experiment is completed successfully.
