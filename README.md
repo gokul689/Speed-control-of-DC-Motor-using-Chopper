@@ -27,9 +27,17 @@ Another way is to open is through START icon of MATLAB Start ⇒ Simulink ⇒ Li
 7.	Save the file. 
 8.	Analyze and record your inference.
 
-## Observation
+# Simulation:
+<img width="1647" height="897" alt="image" src="https://github.com/user-attachments/assets/3154a32b-8719-4796-babd-ec138a5679fd" />
+<img width="1013" height="812" alt="image" src="https://github.com/user-attachments/assets/ca06c1a3-b7c9-4fef-bae0-479434fd5e3e" />
+<img width="961" height="521" alt="image" src="https://github.com/user-attachments/assets/ddba3e9e-0ce4-4a17-a982-98c48d3bb5bf" />
 
-<img width="886" height="420" alt="image" src="https://github.com/user-attachments/assets/7f6095ad-aaef-403a-8f89-784ecea36287" />
+
+## Observation
+<img width="890" height="317" alt="image" src="https://github.com/user-attachments/assets/1623adf8-cf38-493b-bd30-a48afa6a80f1" />
+
+
 
 
 ## Result
+  The experiment is completed successfully.
